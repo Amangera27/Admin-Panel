@@ -1,0 +1,5 @@
+{
+  "name": "Live Analytics Dashboard",
+  "description": "A modern, responsive analytics dashboard built with React and Tailwind CSS, featuring live-updating charts and key performance indicators for monitoring web traffic and user engagement.",
+  "requestFramePermissions": []
+}
